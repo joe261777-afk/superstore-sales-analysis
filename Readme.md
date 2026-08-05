@@ -8,7 +8,7 @@ The dashboard provides an executive overview of sales performance, order activit
 
 Dashboard Preview
 
-!\[Superstore Sales Dashboard\](screenshots/dashboard\_overview.png)
+![Superstore-Sales-Analysis](screenshots/dashboard_overview.png)
 
 Business Questions
 
