@@ -6,7 +6,7 @@ This project analyzes 9,800 retail sales records using Power BI, Power Query, DA
 
 ## Dashboard Preview
 
-![Superstore Sales Analysis Dashboard](screenshots/dashboard_overview.png)
+![Superstore Sales Analysis Dashboard](screenshots/dashboard_overview.png.png)
 
 ## Business Questions
 
